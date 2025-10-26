@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"lainm.prog04_ejerc1","l":"PROG04_Ejerc1"}];updateSearchResults();

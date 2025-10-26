@@ -1,0 +1,41 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+-encoding
+'UTF-8'
+-protected
+--release
+23
+-sourcepath
+'C:/Users/lainm/Documents/NetBeansProjects/PROG04_Ejerc1/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2024. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/lainm/Documents/NetBeansProjects/PROG04_Ejerc1/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'PROG04_Ejerc1 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'PROG04_Ejerc1 1.0-SNAPSHOT API'
+lainm.prog04_ejerc1
+C:\Users\lainm\Documents\NetBeansProjects\PROG04_Ejerc1\src\main\java = 1733346579161
+C:\Users\lainm\Documents\NetBeansProjects\PROG04_Ejerc1\target\reports\apidocs\allclasses-index.html = 1733587573803
+C:\Users\lainm\Documents\NetBeansProjects\PROG04_Ejerc1\target\reports\apidocs\allpackages-index.html = 1733587573808
+C:\Users\lainm\Documents\NetBeansProjects\PROG04_Ejerc1\target\reports\apidocs\element-list = 1733587573738
+C:\Users\lainm\Documents\NetBeansProjects\PROG04_Ejerc1\target\reports\apidocs\help-doc.html = 1733587573843
+C:\Users\lainm\Documents\NetBeansProjects\PROG04_Ejerc1\target\reports\apidocs\index-all.html = 1733587573829
+C:\Users\lainm\Documents\NetBeansProjects\PROG04_Ejerc1\target\reports\apidocs\index.html = 1733587573838
+C:\Users\lainm\Documents\NetBeansProjects\PROG04_Ejerc1\target\reports\apidocs\member-search-index.js = 1733587573813
+C:\Users\lainm\Documents\NetBeansProjects\PROG04_Ejerc1\target\reports\apidocs\module-search-index.js = 1733587573808
+C:\Users\lainm\Documents\NetBeansProjects\PROG04_Ejerc1\target\reports\apidocs\overview-tree.html = 1733587573788
+C:\Users\lainm\Documents\NetBeansProjects\PROG04_Ejerc1\target\reports\apidocs\package-search-index.js = 1733587573813
+C:\Users\lainm\Documents\NetBeansProjects\PROG04_Ejerc1\target\reports\apidocs\search.html = 1733587573829
+C:\Users\lainm\Documents\NetBeansProjects\PROG04_Ejerc1\target\reports\apidocs\tag-search-index.js = 1733587573813
+C:\Users\lainm\Documents\NetBeansProjects\PROG04_Ejerc1\target\reports\apidocs\type-search-index.js = 1733587573813

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="main_fx.BancoVistaController"
+            prefWidth="800.0" prefHeight="400.0">
+
+    
+    <center>
+        <TableView fx:id="tablaCuentas" prefWidth="600.0" prefHeight="400.0">
+            <columns>
+                <TableColumn fx:id="colNombre" text="Nombre" prefWidth="150.0"/>
+                <TableColumn fx:id="colDni" text="DNI" prefWidth="150.0"/>
+                <TableColumn fx:id="colTipo" text="Tipo Cuenta" prefWidth="150.0"/>
+                <TableColumn fx:id="colSaldo" text="Saldo" prefWidth="150.0"/>
+            </columns>
+        </TableView>
+    </center>
+
+    
+    <right>
+        <VBox spacing="10.0" alignment="TOP_CENTER">
+            <padding>
+                <Insets top="20.0" right="20.0" bottom="20.0" left="20.0"/>
+            </padding>
+            <TextField fx:id="txtCantidad" promptText="Cantidad a retirar" />
+            <Button fx:id="btnRetirar" text="Retirar" prefWidth="100.0" />
+        </VBox>
+
+    </right>
+
+</BorderPane>
